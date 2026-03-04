@@ -1,107 +1,255 @@
-# What Behavioral Interviews Are Really Testing
+# Leadership Principles: Showing Interviewers Your Soft Skills
 
-> When most people prepare for behavioral interviews, their first instinct is to memorize templates and practice STAR frameworks. But have you ever stopped to ask: what does the interviewer actually want to hear?
+## What You'll Learn
 
-## Overview
+By the end of this lesson, you will:
 
-This is the first lesson in our Behavioral Interview series. We're not going to talk about techniques or frameworks here. Instead, we're going to tackle the most fundamental question: what are behavioral interviews really testing?
-
-Once you understand this, everything else falls into place. Without this foundation, you could practice a hundred templates and still come across as someone who's just performing rather than being authentic.
-
----
-
-## Why Understanding the "What" Matters First
-
-Too many candidates treat behavioral interviews like a storytelling competition. They think as long as their story sounds impressive, they'll do well. But here's what happens: the interviewer asks one follow-up question, and everything falls apart. Why? Because the story was fabricated, or the candidate never really thought through what they actually did.
-
-Behavioral interviews don't test your acting skills. They test who you actually are—your real experiences and how you think.
-
-By the end of this lesson, you'll understand the three fundamentals that behavioral interviews assess, why "having nothing to say" is the root of most failures, and how to connect your experiences to what interviewers actually care about.
+- Understand why we use Leadership Principles as a framework for evaluating soft skills
+- Know the 10 principles most relevant to new graduates
+- Learn three practical methods for developing your soft skills
 
 ---
 
-## The Three Fundamentals of Behavioral Interviews
+## Why Learn Leadership Principles?
 
-Think of behavioral interview preparation as building a pyramid. This pyramid has three layers, bottom to top, and each one is essential. Most people fail not because they can't communicate well, but because they only focus on the top layer while ignoring the two below.
+In the previous lesson, we covered the three fundamentals of behavioral interviews: content, value, and delivery.
 
-### The First Fundamental: Content—What Did You Actually Do?
+Today, let's dive deeper into the "value" layer.
 
-This is the foundation of the pyramid, and it's the most important layer.
+When an interviewer asks you a behavioral question, there's always an underlying trait they want to assess. But here's the thing—how many of these traits are there?
 
-When preparing for behavioral interviews, most people jump straight to "how do I tell a good story?" They spend hours studying the STAR framework, learning how to hook the interviewer at the start, and crafting powerful endings. But here's the problem: do you actually have a story worth telling?
+The answer: a lot. If you tried to list every competency that behavioral questions across different companies assess, you'd end up with over a hundred. Conflict resolution. Self-awareness. Growth mindset. Decision-making. Risk tolerance. Just looking at this list is overwhelming, let alone preparing for each one individually.
 
-If you've never seriously reflected on your work experiences—if you haven't documented the tough problems you solved, the projects you drove forward, or the challenges you overcame—then your mind is essentially blank. When you're in the interview, you'll either make things up on the spot, give vague answers, or simply draw a complete blank.
+Here's the good news: you don't need to prepare for them individually.
 
-This is why content is the foundation. Without content, every technique is built on sand. You can be a master of the STAR framework, but if what you're filling it with is empty, vague, or improvised, the interviewer will see right through you.
+Amazon did something smart. They systematized all these scattered competencies into 16 **Leadership Principles**. This framework is well-known across the industry. It's not just Amazon that uses it—almost every major company evaluates soft skills using similar underlying criteria.
 
-So the first step in behavioral interview prep isn't learning STAR. It's mining your own experience. Go through the past few years of your career, one project at a time. Which project left the biggest impression? Which challenge felt the hardest? Which problem did you solve most elegantly? These become your ammunition.
+Here's an example. When an interviewer asks "Tell me about a time when things went wrong," what are they really looking for? They want to see if you can take responsibility, reflect on what happened, and fix the problem. That's essentially **Ownership**. When they ask "Tell me about a time you had to learn something new quickly," they want to see your learning ability. That's **Learn and Be Curious**.
 
-Why do most people get stuck at this layer? Because we don't naturally reflect on our work. We finish a project and move on. We don't stop to think, "What did I actually learn from this?" or "How did I solve that tricky problem?" or "What was my thinking process?" Then, two weeks before an interview, we start preparing and realize our minds are blank. It's not that we haven't done anything—it's that we never stored those experiences in a way we can access.
+So instead of memorizing hundreds of scattered competencies, master Leadership Principles. Nail a few core principles, and you can handle most behavioral questions.
 
-### The Second Fundamental: Value—What Does This Story Have to Do with the Question?
+You might be thinking: I'm not interviewing at Amazon, so why should I learn their stuff?
 
-Having content isn't enough. You might have ten great stories, but which one should you tell for the question the interviewer just asked?
-
-This brings us to the second layer: value alignment.
-
-Every behavioral question has an underlying trait or skill the interviewer wants to assess. When they ask "Tell me about a time you dealt with conflict," they're not just looking for a conflict story—they want to see your conflict resolution skills. When they ask "Tell me about a time you failed," they want to see your self-awareness and growth mindset. When they ask "Tell me about a time you had to convince someone," they want to see your ability to influence and communicate.
-
-Your story can be amazing, but if it doesn't address what they're actually looking for, you've missed the point. If they ask about handling conflict and you tell a story about a technically impressive project with no interpersonal challenges whatsoever—that story is worthless for that question because it doesn't hit the value point they care about.
-
-The second layer is about connecting your real experiences to the value points interviewers care about. This requires two things: understanding what common behavioral questions are really testing, and reviewing your stories to figure out which questions each one can answer.
-
-Here's something interesting: the same story, told from different angles, can answer different questions. Say you worked on a cross-functional project. Framed around "working across teams," it answers collaboration questions. Framed around "getting others to accept your approach," it answers influence questions. Framed around "obstacles you faced," it answers conflict questions. The key is knowing what each question is really testing, then angling your story accordingly.
-
-### The Third Fundamental: Delivery—How Do You Tell the Story Clearly?
-
-Once you have content and understand value alignment, then—and only then—do you worry about how to tell the story.
-
-This is the layer everyone knows about. STAR framework. Structured communication. Strong opening. Powerful conclusion. Time management. Hitting the key points. Most behavioral interview prep materials focus entirely on this layer.
-
-Is this layer important? Yes. But its importance is severely overrated.
-
-Delivery is the polish, not the substance. If your underlying content is empty and the value alignment is off, no amount of polish will save you. You can deliver the most perfectly structured STAR response, but if the story itself is hollow, the interviewer will just think you're reciting a template. On the flip side, if your content is solid and your value alignment is clear, even if your delivery is a bit rough—some stumbles, structure not quite perfect—the interviewer will still sense your authenticity and depth.
-
-Don't put the cart before the horse. Delivery is what you refine last, not what you should spend the most time on upfront.
+Simple: **Leadership Principles aren't Amazon-exclusive. They represent the industry's consensus on what makes a good employee.** Amazon just wrote it down explicitly. Other companies may not say it out loud, but they're evaluating the same things. Learn LP, and you can use it anywhere.
 
 ---
 
-## Getting the Priorities Right
+## The 10 Leadership Principles Most Relevant to New Graduates
 
-Let me clarify the relationship between these three layers.
+There are 16 Leadership Principles in total, but you don't need to master all of them.
 
-Content is the foundation. What have you actually done? Are these experiences stored in your mind, organized, ready to access? If this layer is empty, the other two layers are meaningless.
+The more senior you are, the more principles you'll need to demonstrate. But as a new graduate, you only need to focus on the core ones first. After a few years of work experience, you'll naturally have more stories to demonstrate the others.
 
-Value is the bridge. What is each behavioral question really testing? Can your story hit that point? If you have stories but don't know how to match them to questions, your answers will miss the mark.
+Let's start with what matters most, then expand from there.
 
-Delivery is the presentation. What framework, structure, and language do you use to tell your story? This layer is the polish on top.
+Here are the 10 principles most relevant to new graduates, organized into three tiers:
 
-Remember the priority: Content > Value > Delivery.
+### Tier 1: Core Essentials (Expect These in Every Interview)
 
-Most people have this backwards. They spend 80% of their time on how to tell stories and 20% on what to tell. It should be the other way around. Spend the bulk of your time mining and organizing your experiences. Then figure out which questions each story can answer. Only after that should you think about telling them better.
+#### 1. Learn and Be Curious
 
----
+**What it means:** Stay curious about new things and learn new technologies and domains quickly.
 
-## Reflection
+**Why it matters:** Your biggest advantage as a new graduate is your learning ability. Companies hire you not for what you know now, but for how quickly you can learn new things.
 
-In this lesson, we didn't cover any "techniques." But we figured out the most important question.
+**Example story:**
 
-Behavioral interviews don't test your performance ability. They test three things: content, value, and delivery. Content is what you actually did—the foundation, without which everything else is empty. Value is whether your experiences can hit what the interviewer cares about—the connection. Delivery is how you tell the story clearly—the polish.
-
-Most people fail not because they can't tell stories, but because they have no stories to tell, or the stories they tell don't match the questions being asked.
-
-Starting today, put "mining yourself" first.
+> **Situation:** My project required building an AI system using AWS Bedrock, but I had never worked with AWS before. **Task:** I needed to learn it and complete the feature within two weeks. **Action:** I used Claude AI to help me work through the official documentation, running small experiments as I learned. Whenever I hit an error, I had the AI help me analyze it. I kept daily learning notes, and within three days I could write demos independently. **Result:** I completed the feature within two weeks and wrote documentation to help teammates get up to speed quickly.
 
 ---
 
-## Mentor's Note
+#### 2. Deliver Results
 
-I've seen too many candidates who have their interview techniques down cold. They can recite the STAR framework backwards. But when they're actually in the interview, their answers either feel hollow, or they crumble at the first follow-up question.
+**What it means:** Get things done with measurable outcomes. Not "I worked really hard," but "here's what I actually delivered."
 
-Why? Because they skipped the most important step: seriously reflecting on what they've actually done.
+**Why it matters:** Companies need people who deliver, not people who just talk about how hard they tried.
 
-Behavioral interviews aren't testing your acting. They're testing you as a person. If you don't even know what you've done, what you've learned, how you've grown—how can you expect the interviewer to believe in you?
+**Example story:**
 
-Content is the foundation. Without real experiences, no framework can save you. Value is the bridge. Your story has to connect to what the interviewer's question is really about, or you're off-topic. Delivery is the bonus. With the first two layers solid, imperfect delivery is fine. Without them, perfect delivery is useless.
+> **Situation:** My senior thesis required building a data analytics dashboard from scratch. **Task:** Complete it within three months and present to my advisor and committee. **Action:** I set weekly milestones and tracked progress using GitHub. When I hit technical roadblocks, I consulted documentation and AI, ensuring I had something demonstrable every week. **Result:** Delivered on time with a dashboard displaying 10+ key metrics in real-time. Received honors for my thesis.
 
-Before you learn any interview techniques, spend time genuinely mining your own experiences. Get this step right, and everything else becomes much easier.
+---
+
+#### 3. Ownership
+
+**What it means:** Treat projects as your own and proactively take on responsibilities beyond your scope. Not "that's not my job," but "I'll handle this."
+
+**Why it matters:** Companies love employees who don't need to be chased down.
+
+**Example story:**
+
+> **Situation:** During a team project, our AWS account wasn't enterprise-tier, so some advanced features were unavailable. **Task:** This wasn't technically my responsibility, but it would impact project timelines. **Action:** I didn't just report the problem and walk away. I researched solutions, found that contacting support could resolve it, and brought my findings and recommendations to my manager. I'd never filed a support ticket before, but I used AI to self-learn the process and ultimately resolved the issue. **Result:** Problem solved within two days, project stayed on track.
+
+---
+
+#### 4. Bias for Action
+
+**What it means:** Make decisions and take action even with incomplete information. Don't wait for everything to be perfect—start doing, then adjust.
+
+**Why it matters:** Many new graduates overthink and underact.
+
+**Example story:**
+
+> **Situation:** The day before a project demo, I discovered a bug that would crash the core feature. **Task:** It had to be fixed before the next day. **Action:** I didn't wait for teammates or put it off. That night, I immediately started debugging with Claude Code, testing and fixing as I went. By 1 AM, I'd found the root cause and fixed it. **Result:** Demo went smoothly the next day. The client didn't notice any issues.
+
+---
+
+### Tier 2: Bonus Points (Show These When You Can)
+
+#### 5. Customer Obsession
+
+**What it means:** Think from the user's perspective, not just the technical perspective.
+
+**Example story:**
+
+> While building a chatbot, I noticed users frequently made typos that caused matching failures. Instead of thinking "that's the user's problem," I proactively added fuzzy matching. User experience improved significantly.
+
+---
+
+#### 6. Dive Deep
+
+**What it means:** Willing to dig into technical details and root causes, not satisfied with surface-level answers.
+
+**Example story:**
+
+> API responses were slow. Instead of just saying "server issue," I used profiling tools to identify that database queries weren't using indexes. After adding indexes, response time dropped from 3 seconds to 200 milliseconds.
+
+---
+
+#### 7. Insist on the Highest Standards
+
+**What it means:** Hold yourself and your work to high standards, not satisfied with "good enough."
+
+**Example story:**
+
+> After writing my code, I didn't just submit it. I created a code review checklist, refactored naming and comments, ensuring even newcomers could understand it.
+
+---
+
+#### 8. Invent and Simplify
+
+**What it means:** Solve problems with new approaches and simplify complexity.
+
+**Example story:**
+
+> Our team had to manually generate reports every week—tedious work. I wrote an automation script that turned 2 hours of work into 5 minutes.
+
+---
+
+### Tier 3: Show When Opportunity Arises
+
+#### 9. Earn Trust
+
+**What it means:** Build trust through teamwork and own your mistakes.
+
+**Example story:**
+
+> My code caused a production bug. I didn't deflect blame—I immediately admitted it was my fault and proactively fixed it. My teammates actually trusted me more after that.
+
+---
+
+#### 10. Have Backbone; Disagree and Commit
+
+**What it means:** Speak up with different opinions, but fully commit once a decision is made.
+
+**Example story:**
+
+> My manager proposed a technical approach that I analyzed and found problematic. I brought data to the discussion and explained my concerns. We ended up going with my manager's approach anyway, but I fully committed and ensured the project succeeded.
+
+---
+
+## Do I Have These Skills? How Do I Develop Them?
+
+After reading the above, you might think: "These stories sound impressive, but I don't think I have experiences like that."
+
+Don't worry. Soft skills aren't innate—they can be developed. The key is three methods:
+
+### Method 1: Reflect on Your Past Experiences
+
+**The principle:** You've actually done more than you realize. You just haven't recognized the value.
+
+**How to do it:**
+
+1. Think back to projects, internships, coursework you've completed
+2. Ask yourself: What problems did I encounter? How did I solve them?
+3. Structure it using the STAR format (Situation-Task-Action-Result)
+
+**Why it works:** Many people think they "have nothing to say" because they haven't reflected seriously. When you organize experiences using the STAR framework, you'll realize "oh, that thing I did was actually Ownership."
+
+---
+
+### Method 2: Ask Experts—"What Would You Do?"
+
+**The principle:** Learn how experts think and expand your cognitive boundaries.
+
+**How to do it:**
+
+1. Find someone you admire—a mentor, senior colleague, or AI
+2. Describe a situation you encountered
+3. Ask: "If you faced this problem, how would you handle it?"
+4. Compare their approach to yours and identify gaps
+
+**Why it works:** Often, it's not that you can't do something—you just didn't know that approach was possible. Hearing how experts think expands your options.
+
+---
+
+### Method 3: Thought Experiments—Mental Rehearsal
+
+**The principle:** Even without real experience, you can improve through simulated practice.
+
+**How to do it:**
+
+1. Imagine a hypothetical scenario (e.g., "deadline approaching but a teammate is out sick")
+2. Think seriously: What information do I need first? What are my options?
+3. Pick an approach and think through exactly how you'd execute it
+4. Reflect: What are the pros and cons of this approach? How could it be improved?
+
+**Why it works:** This isn't "making up stories"—it's genuine mental practice. When you seriously work through thought experiments, your thinking patterns change. Next time you face a similar situation, you'll instinctively respond better.
+
+---
+
+## Mentor's Note: Master One, Unlock All
+
+You might be thinking: "There are hundreds of behavioral questions. How could I possibly prepare for each one?"
+
+Let me share a secret: **You don't need to prepare for hundreds of questions. You just need to understand what's behind them.**
+
+Take this example: "What's your biggest weakness?"
+
+Many people fear this question, thinking it's a trap. But if you understand the interviewer's intent, you'll see it's actually straightforward.
+
+The interviewer wants to see:
+
+1. **Can you recognize your own weaknesses?** (self-awareness)
+2. **Have you treated that weakness as a "project" to study and improve?** (problem-solving ability)
+
+So the framework for answering this question is:
+
+- Acknowledge a real weakness (not "I'm too much of a perfectionist" fake humility)
+- Explain how you discovered this weakness
+- Describe what actions you took to improve
+- Show the results of your improvement
+
+See what's happening? This is fundamentally testing your **Ownership** (proactive improvement) and **Learn and Be Curious** (willingness to grow).
+
+**So it's not about preparing for hundreds of questions individually. Master the core principles, and you can handle them all.**
+
+What if you encounter an unfamiliar question? Simple—ask AI to help you break it down:
+
+- "What is this question fundamentally testing?"
+- "Which Leadership Principle should I use to frame my answer?"
+
+Once you develop the habit of "deconstructing questions to their essence," you'll find that interviews are no longer about "memorizing answers" but "showing the real you."
+
+This is what soft skills truly mean: **Not performance, but your authentic way of thinking and acting.**
+
+---
+
+## Key Takeaways
+
+1. **Why learn LP?** — There are hundreds of value points, but LP systematizes them. Master a few core principles, and you can handle most questions. LP isn't Amazon-exclusive—it's an industry consensus.
+2. **New grads: focus on the core** — The Tier 1 principles (Learn and Be Curious, Deliver Results, Ownership, Bias for Action) are your top priorities. More senior roles require more, but let's start with what matters most.
+3. **Three development methods** — Reflect on experiences, ask experts, run thought experiments. These aren't about "making up stories" for interviews—they genuinely develop your capabilities.
+4. **Master the core, unlock everything** — Understanding the essence of questions matters more than memorizing answers.
+
+In the next lesson, we'll start hands-on practice—using AI tools to mine your own case stories.

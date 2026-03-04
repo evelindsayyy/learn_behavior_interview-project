@@ -1,54 +1,33 @@
-# Exercise: Learn the Leadership Principles and Uncover Your First Case
+# Understanding Leadership Principles
 
 ## Objective
 
-Read the [Leadership Principles tutorial](https://github.com/easyscale-academy/learn_behavior_interview-project/tree/02-Leadership-Principles/), understand the three methods for building your soft skills, then use the AI coaching tool to write your first STAR-format case.
+Learn why Leadership Principles are an effective framework for behavioral interviews, understand the 10 principles most relevant to new graduates, and discover three methods for developing soft skills.
 
----
+Read the tutorial: [Leadership Principles: Showing Interviewers Your Soft Skills](https://github.com/sanhehu/learn_behavior_interview-project/tree/02-Leadership-Principles)
 
-## How-to Guide
+## Actionable Items
 
-### Step 1: Read the tutorial
+1. Read the full tutorial to understand why LP systematizes hundreds of value points
+2. Focus on the Tier 1 principles: Learn and Be Curious, Deliver Results, Ownership, Bias for Action
+3. Understand the three methods for developing soft skills: reflecting on experiences, asking experts, and thought experiments
 
-Find the companion document *"Leadership Principles: Showing Interviewers Your Soft Skills"* and read through the whole thing.
-
-**Key things to take away:**
-
-- The 10 LPs that matter most for new graduates
-- The three methods for developing soft skills: reflection on past experiences, learning from mentors, and thought experiments
-- The "master one, unlock all" mindset for behavioral interviews
-
-**Estimated time: 5–8 minutes**
-
-### Step 2: Launch the LP Case Mining Coach
-
-Make sure you have access to the AI tool, then type `Start` in the chat. The coach will walk you through all 10 Leadership Principles and ask which one you'd like to work on.
-
-### Step 3: Pick an LP and build your case
-
-Start with one of the four core principles in the top tier:
-
-- Learn and Be Curious
-- Deliver Results
-- Ownership
-- Bias for Action
-
-Follow the coach's prompts to build a complete STAR-format case, then share the conversation log with your mentor.
-
-**Estimated time: 20–30 minutes**
-
----
+**Estimated time:** 15-20 minutes
 
 ## Checklist
 
-- [ ] **Read the tutorial** — Work through *"Leadership Principles: Showing Interviewers Your Soft Skills"* from start to finish
-- [ ] **Understand the three methods** — Be able to explain what "reflecting on past experiences," "learning from mentors," and "thought experiments" mean and why each one works
-- [ ] **Complete a case** — Use the LP Case Mining Coach to produce a complete STAR-format case and save it
+- [ ] **Understand why we use LP** — Can explain why Leadership Principles help you handle most behavioral questions without memorizing hundreds of competencies
+- [ ] **Know the core 4 principles** — Can describe Learn and Be Curious, Deliver Results, Ownership, and Bias for Action in your own words
+- [ ] **Understand the three development methods** — Can explain what "reflecting on experiences," "asking experts," and "thought experiments" mean and why each works
 
----
+## Submission & Verification
 
-## 💡 Tips
+This is a reading-only lesson. Once you've completed the reading and understand the core concepts, you're ready to move on to the next lesson where we'll practice using AI tools to mine your own case stories.
 
-- If you feel like you "don't have anything worth talking about," start by thinking through recent projects, coursework, or internship experiences
-- Don't chase the perfect story — small, everyday moments can absolutely demonstrate Leadership Principles
-- This is just your first practice run. Make a habit of using this tool and aim to develop 1–2 new cases each week
+## Grading Rubric
+
+> **For instructors and /teach-check assistant** — Students may skip this section.
+
+- **Framework understanding:** Can the learner explain why LP is useful even if they're not interviewing at Amazon?
+- **Priority recognition:** Does the learner understand why new graduates should focus on Tier 1 principles first?
+- **Method comprehension:** Can the learner articulate how each of the three development methods works and when to use them?
