@@ -13,3 +13,7 @@ Building on the "value" layer from lesson 01, learn why Leadership Principles sy
 ## 03-AI-Case-Mining
 
 Hands-on practice: build your own AI Case Mining Coach using Claude Projects, ChatGPT Projects, or Gemini Gems. Learn why interviewing yourself is the best way to uncover stories when you "have the goods but can't get them out." Complete 3 STAR-format cases and save them to GitHub as part of your job search materials library.
+
+## 04-Some-Good-Examples
+
+A reading-only lesson: study six exemplary STAR stories across different roles (Data Scientist, Backend Engineer, PM, Student, Tech Lead, Operations Coordinator) and Leadership Principles. Learn what makes stories compelling—specific details, real tension, clear individual contribution, multi-level results—and how to handle follow-up questions. Build your internal compass before writing your own.

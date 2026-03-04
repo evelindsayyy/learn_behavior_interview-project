@@ -1,149 +1,208 @@
-# Interview Yourself with AI: Mining Your Cases
+# Six Exemplary STAR Stories: A Case Study Session
 
-## What You'll Learn
+> Study six real behavioral interview stories across different roles, industries, and Leadership Principles. Learn what makes a story compelling—before you write your own.
+
+---
+
+## Overview
+
+This lesson is different. No writing. No exercises. Just reading.
+
+You'll study six carefully selected behavioral interview stories from candidates in different industries, at different career stages, playing different roles. A fresh-out-of-college student. A mid-career backend engineer. A product manager. An operations coordinator. Some stories are packed with technical detail—SQL queries, circuit breakers, Kafka configurations. Others don't have a single line of code.
+
+What they share: **they're all good stories.** Clear structure. Specific details. Real tension. And they all show how to handle follow-up questions—which is where interviews are won or lost.
+
+After reading these, you'll have an intuitive sense of what "good" actually looks like.
+
+---
+
+## Learning Objectives
+
+**Why read other people's stories before writing your own?**
+
+You can't hit a target you can't see. Reading about the STAR framework in theory is one thing. Seeing it executed well is another. You need to see how a Situation sets up stakes, how an Action section earns its detail, how Results land on multiple levels, and how follow-up questions get handled without breaking a sweat.
+
+Here's what else you'll notice: storytelling style varies dramatically by background. Engineers talk about latency percentiles and database indexes. PMs talk about stakeholder alignment and trade-off decisions. Operations people talk about process redesign and cross-functional coordination. But across all backgrounds, **the fundamentals are the same**: real tension, specific action, measurable outcomes.
 
 By the end of this lesson, you will:
 
-- Understand why "interviewing" is the best way to mine cases
-- Know how to build your own AI case mining tool
-- Complete 3 Leadership Principles cases and save them to GitHub
+1. Understand how six different Leadership Principles get demonstrated through concrete stories
+2. See how stories with zero technical content can be just as powerful as highly technical ones
+3. Learn why follow-up questions matter—and how the best candidates prepare for them
 
 ---
 
-## Why Use AI to "Interview" Yourself?
+## Prerequisites
 
-In the previous lesson, we learned about Leadership Principles and three methods for developing soft skills. But you might have noticed a problem:
-
-**I know I've done things, but I just can't write them down.**
-
-This is completely normal.
-
-The hardest part of writing cases isn't "having no experiences"—it's "having the goods but not being able to get them out." You have scattered memories in your head, but when you sit down to write them into a structured STAR format, nothing comes out. Either too vague, too rambling, or you just don't know where to start.
-
-So what's the best solution? **Have someone interview you.**
-
-When someone asks you questions, you naturally start recalling details, organizing your thoughts, and articulating them. This is way easier than trying to write on your own.
-
-The problem is, who's going to interview you? A mentor? A friend? They might not have time, and they might not know how to ask the right questions.
-
-**That's where AI comes in.**
-
-AI is available anytime. It can guide you to recall details. It can help you organize everything into a structured document. And you can use it repeatedly—write one case today, another tomorrow, and build up your library over time.
+- Familiarity with the STAR framework (Situation, Task, Action, Result)
+- Basic understanding of Amazon's Leadership Principles
+- Comfortable reading English-language professional content
 
 ---
 
-## Building Your AI Case Mining Tool
+## What You'll Study
 
-We'll use the "Projects" feature on AI platforms to build your own dedicated case mining coach.
+Six stories covering six Leadership Principles, from six different backgrounds:
 
-### Supported Platforms
+**Case 1: Dive Deep**
+- Role: Data Scientist
+- Industry: E-commerce
+- Core tension: Discovering a hidden data problem that others missed
+- Technical depth: High
+- Read: [case-01-dive-deep-uncovering-a-hidden-data-leakage.md](docs/examples/case-01-dive-deep-uncovering-a-hidden-data-leakage.md)
 
-You can choose any of the following platforms:
+**Case 2: Deliver Results**
+- Role: Backend Engineer
+- Industry: Fintech / Payments
+- Core tension: Shipping under extreme time pressure
+- Technical depth: High
+- Read: [case-02-deliver-results-fixing-a-payment-service-bottleneck.md](docs/examples/case-02-deliver-results-fixing-a-payment-service-bottleneck.md)
 
-- **Claude** — Use [Claude Projects](https://claude.ai)
-- **ChatGPT** — Use [ChatGPT Projects](https://chatgpt.com) or GPTs
-- **Gemini** — Use [Gemini Gems](https://gemini.google.com)
+**Case 3: Earn Trust**
+- Role: Product Manager
+- Industry: Healthcare SaaS
+- Core tension: Rebuilding relationships after making a significant mistake
+- Technical depth: Low
+- Read: [case-03-earn-trust-how-i-over-promised-to-our-biggest-client-damaged-two-relationships.md](docs/examples/case-03-earn-trust-how-i-over-promised-to-our-biggest-client-damaged-two-relationships.md)
 
-They all work the same way: you set up a "system prompt" that makes the AI play a specific role and follow a specific workflow to guide you.
+**Case 4: Bias for Action**
+- Role: Student / Events Director
+- Industry: Campus
+- Core tension: Executing a crisis response with zero resources
+- Technical depth: None
+- Read: [case-04-bias-for-action-the-venue-fell.md](docs/examples/case-04-bias-for-action-the-venue-fell.md)
 
-### Setup Steps
+**Case 5: Insist on Highest Standards**
+- Role: Tech Lead
+- Industry: HR SaaS
+- Core tension: Technical judgment versus business pressure
+- Technical depth: Medium-High
+- Read: [case-05-insist-on-the-highest-standards-i-delayed-a-launch-to-add-a-fallback.md](docs/examples/case-05-insist-on-the-highest-standards-i-delayed-a-launch-to-add-a-fallback.md)
 
-**Step 1: Create a new project**
-
-On your platform of choice, create a new Project/Gem.
-
-**Step 2: Set the system prompt**
-
-Copy the following prompt into the project's "Instructions" or system prompt field:
-
-👉 [LP Case Mining Coach - English Prompt](./docs/projects/case-writing/00-instruction.md)
-
-**Step 3: Test it out**
-
-Type `Start` in the chat and see if the AI begins guiding you as expected.
-
-If everything works, your AI case mining tool is ready!
-
----
-
-## How to Use This Tool
-
-### Basic Workflow
-
-1. Type `Start` to begin
-2. Pick a Leadership Principle
-3. AI gives you examples and asks if you have similar experiences
-4. Chat with the AI—it'll help you dig into details
-5. Choose a time duration (2 min / 5 min / 10 min)
-6. AI outputs a complete STAR-format case
-7. Review, revise, save
-
-### Pro Tips
-
-**If you have existing materials**—like a resume, previous case write-ups, or project docs—just paste them to the AI. It'll help you organize and expand on them.
-
-**If you really can't think of an experience**—the AI will guide you through a "thought experiment," using hypothetical scenarios to train your thinking. You can write this up as a case too.
-
-**Do one case at a time**—don't try to rush through multiple cases at once. One well-crafted case is better than five half-baked ones.
+**Case 6: Ownership**
+- Role: Operations Coordinator
+- Industry: Outpatient Healthcare
+- Core tension: Driving cross-functional change without formal authority
+- Technical depth: None
+- Read: [case-06-ownership-no-one-owned-the-no-show-problem.md](docs/examples/case-06-ownership-no-one-owned-the-no-show-problem.md)
 
 ---
 
-## Assignment
+## Key Concepts
 
-Complete **3 cases for different LPs** and save them to your GitHub.
+### What Makes a Story Good?
 
-### Why Save to GitHub?
+After reading these six cases, you'll notice that strong stories share certain characteristics:
 
-These cases aren't just homework you submit and forget. They're part of your **job search materials library**.
+**1. Specific numbers and details**
 
-You'll keep adding more cases over time, aiming to cover all 10 core LPs. These materials will stay with you—ready to review, practice, and update whenever you're preparing for interviews.
+Not "we improved performance" but "P99 latency dropped from 4,200ms to 61ms." Not "the event went well" but "127 attendees, 91% show rate—the highest in the event's five-year history."
 
-So start the habit now: **manage your cases on GitHub.**
+**2. Genuine tension and stakes**
 
-### Requirements
+Every story has a moment where you feel "if this doesn't get solved, something bad happens." Data leakage affecting 12 million users. A payment system failing 72 hours before Black Friday. A venue cancellation 15 hours before a career fair. A major client about to churn.
 
-1. **Complete at least 3 cases** — Each case should cover a different Leadership Principle
-2. **Save to GitHub** — Create a folder in your repo (e.g., `interview-cases/`) and put your 3 Markdown files there
-3. **Submit 3 links to your mentor** — One GitHub link per case
+**3. Clear individual contribution**
 
-### Recommended LP Choices
+Not "the team did X" but "I did X." The Action section shows exactly what you did, how you did it, and why you made those choices.
 
-If you're not sure where to start, go with the Tier 1 principles:
+**4. Multi-level results**
 
-- Learn and Be Curious
-- Deliver Results
-- Ownership
-- Bias for Action
+Not just immediate outcomes (fixed the bug, ran the event) but lasting impact (built a detection mechanism that became team standard, changed how we evaluate vendors, got adopted by other teams).
 
-These are the most frequently asked in interviews. Get these down first.
+### Why Follow-Up Questions Matter
 
-### Time Estimate
+Every case ends with 4-5 follow-up questions and suggested angles for answering them. These simulate what an interviewer might ask after hearing your story.
 
-Each case takes about 20-30 minutes. Total: 1-2 hours.
+Interviewers ask follow-ups to:
 
-You don't have to do all 3 in one sitting. Spread them out—one per day works great.
+- **Verify authenticity**: Do the details hold up? Did you actually do this?
+- **Test depth of thinking**: What other options did you consider? Why didn't you choose them?
+- **Explore edge cases**: What if things had gone differently? What if it failed?
+- **Assess learning**: What did you take away from this experience? What would you do differently next time?
 
----
-
-## Mentor's Note: Interviewing Is the Best Way to Learn
-
-A lot of people think writing cases means sitting down and "writing." But actually, the best way is to "talk."
-
-When someone asks you questions, you're forced to recall, think, and articulate. That process itself helps you organize your thoughts. AI makes a great interviewer—it won't interrupt you, won't judge you, and will keep asking follow-up questions until your story is clear.
-
-I've seen so many students who start by saying "I don't have anything interesting to share." But as we talk, they realize, "Oh wow, that thing I did was actually pretty valuable."
-
-**You've done more than you think. You just need someone to help you dig it out.**
-
-That's the value of this tool: it doesn't help you "make up stories"—it helps you "find your own stories."
-
-Now go build your AI coach and start mining your first case.
+Preparing for follow-ups matters more than preparing your main story—because you can memorize a story, but you can't memorize follow-up answers. You have to actually understand what you did.
 
 ---
 
-## Key Takeaways
+## Reading Guide
 
-1. **Interviewing is the best mining method** — When you can't write it yourself, let AI "interview" you
-2. **Build your AI tool** — Use Claude Project / ChatGPT Project / Gemini Gem with the system prompt
-3. **Complete 3 cases** — Save them to GitHub as part of your job search materials library
-4. **This is just the beginning** — Aim to cover all 10 core LPs, make it a habit to keep building
+**How to read these cases:**
+
+1. **Read straight through first** — Get the rhythm of the full story before analyzing
+2. **Study the commentary** — Each section has a "Why this works" explanation
+3. **Examine the follow-ups** — See what an interviewer might probe and how to handle it
+4. **Compare across cases** — How does a technical story differ from a non-technical one? A senior person's story versus a student's?
+
+**Questions to ask yourself while reading:**
+
+- Where's the tension in this story? What creates the drama?
+- How does the Action section prove this person's individual contribution?
+- What's the long-term impact beyond the immediate result?
+- If this were your story, could you handle the follow-up questions?
+
+---
+
+## Reflection: What to Notice
+
+After reading all six cases, you might observe:
+
+**Technical depth doesn't determine story quality**
+
+Case 4 (campus career fair) and Case 6 (clinic operations) have zero code, but they're just as compelling. Great stories are about problem-solving mindset, not technical jargon.
+
+**Each LP has its own "signature tension"**
+
+- Dive Deep: "I found what others missed"
+- Deliver Results: "I shipped under impossible constraints"
+- Earn Trust: "I recovered from a mistake I made"
+- Bias for Action: "I decided and acted with incomplete information"
+- Insist on Highest Standards: "I chose quality over speed, against pressure"
+- Ownership: "I drove change without authority"
+
+**Follow-up answers require honesty, not perfection**
+
+Notice how the Case 3 (Earn Trust) candidate admits their mistake directly. Interviews aren't about proving you've never failed—they're about showing how you handle failure and learn from it.
+
+---
+
+## Mentor's Note
+
+**Why this lesson is reading-only:**
+
+Before I teach you to write, I want you to see what good looks like.
+
+Too many candidates start preparing for behavioral interviews by immediately drafting their own stories—then have no idea whether what they wrote is any good. They have no reference point. They don't know what level of detail is "enough," what parts to expand, what to cut.
+
+These six cases are handpicked to cover the spectrum: technical and non-technical, early career and experienced, success stories and "recovered from failure" stories. Each case has commentary explaining *why* it works—what the interviewer is thinking at each turn.
+
+Once you've internalized these examples, you'll have an internal compass. When you write your own stories, you'll know: "Is my Action section specific enough? Does my result have lasting impact? Can I survive the follow-up questions?"
+
+That compass is more valuable than any template.
+
+**Key insights:**
+
+- Great stories aren't born—they're designed. But you can only design well if you know what "great" looks like
+- Interviewers have heard thousands of stories. They can tell in seconds whether you're reciting versus truly understanding
+- Follow-up questions are the real test. How deeply you understand your own story becomes obvious here
+
+**Next steps:**
+
+After reading these cases, you're ready to start mining your own story material. The next lesson will cover how to extract the stories worth telling from your own experience.
+
+---
+
+## Quick Reference
+
+**Case list:**
+
+- [Case 1: Dive Deep](docs/examples/case-01-dive-deep-uncovering-a-hidden-data-leakage.md)
+- [Case 2: Deliver Results](docs/examples/case-02-deliver-results-fixing-a-payment-service-bottleneck.md)
+- [Case 3: Earn Trust](docs/examples/case-03-earn-trust-how-i-over-promised-to-our-biggest-client-damaged-two-relationships.md)
+- [Case 4: Bias for Action](docs/examples/case-04-bias-for-action-the-venue-fell.md)
+- [Case 5: Insist on Highest Standards](docs/examples/case-05-insist-on-the-highest-standards-i-delayed-a-launch-to-add-a-fallback.md)
+- [Case 6: Ownership](docs/examples/case-06-ownership-no-one-owned-the-no-show-problem.md)
+
+**Key files:**
+
+- `docs/examples/` — Directory containing all case study documents
