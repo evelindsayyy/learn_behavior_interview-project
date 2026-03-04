@@ -1,33 +1,54 @@
-# Understanding What Behavioral Interviews Test
+# Exercise: Learn the Leadership Principles and Uncover Your First Case
 
 ## Objective
 
-Understand the three fundamentals that behavioral interviews assess: content, value, and delivery. This foundational knowledge will guide all your future preparation.
+Read the [Leadership Principles tutorial](https://github.com/easyscale-academy/learn_behavior_interview-project/tree/02-Leadership-Principles/), understand the three methods for building your soft skills, then use the AI coaching tool to write your first STAR-format case.
 
-Read the tutorial: [What Behavioral Interviews Are Really Testing](https://github.com/sanhehu/learn_behavior_interview-project/tree/01-What-is-Behavior-Interview)
+---
 
-## Actionable Items
+## How-to Guide
 
-1. Read the full tutorial to understand the three-layer pyramid model
-2. Reflect on why "content" is the foundation of behavioral interview success
-3. Understand how to connect your stories to the "value points" interviewers care about
+### Step 1: Read the tutorial
 
-**Estimated time:** 15-20 minutes
+Find the companion document *"Leadership Principles: Showing Interviewers Your Soft Skills"* and read through the whole thing.
+
+**Key things to take away:**
+
+- The 10 LPs that matter most for new graduates
+- The three methods for developing soft skills: reflection on past experiences, learning from mentors, and thought experiments
+- The "master one, unlock all" mindset for behavioral interviews
+
+**Estimated time: 5–8 minutes**
+
+### Step 2: Launch the LP Case Mining Coach
+
+Make sure you have access to the AI tool, then type `Start` in the chat. The coach will walk you through all 10 Leadership Principles and ask which one you'd like to work on.
+
+### Step 3: Pick an LP and build your case
+
+Start with one of the four core principles in the top tier:
+
+- Learn and Be Curious
+- Deliver Results
+- Ownership
+- Bias for Action
+
+Follow the coach's prompts to build a complete STAR-format case, then share the conversation log with your mentor.
+
+**Estimated time: 20–30 minutes**
+
+---
 
 ## Checklist
 
-- [ ] **Understand the three fundamentals** - Can explain content, value, and delivery in your own words
-- [ ] **Grasp the priority order** - Understand why Content > Value > Delivery
-- [ ] **Recognize common mistakes** - Know why jumping straight to techniques often fails
+- [ ] **Read the tutorial** — Work through *"Leadership Principles: Showing Interviewers Your Soft Skills"* from start to finish
+- [ ] **Understand the three methods** — Be able to explain what "reflecting on past experiences," "learning from mentors," and "thought experiments" mean and why each one works
+- [ ] **Complete a case** — Use the LP Case Mining Coach to produce a complete STAR-format case and save it
 
-## Submission & Verification
+---
 
-This is a reading-only lesson. Once you've completed the reading and understand the core concepts, you're ready to move on to the next lesson where we'll start the hands-on exercises.
+## 💡 Tips
 
-## Grading Rubric
-
-> **For instructors and /teach-check assistant** — Students may skip this section.
-
-- **Concept understanding:** Can the learner articulate the three fundamentals (content, value, delivery) and explain their relationship?
-- **Priority recognition:** Does the learner understand why content comes before techniques?
-- **Self-reflection:** Has the learner started thinking about their own experiences and how they might use them in behavioral interviews?
+- If you feel like you "don't have anything worth talking about," start by thinking through recent projects, coursework, or internship experiences
+- Don't chase the perfect story — small, everyday moments can absolutely demonstrate Leadership Principles
+- This is just your first practice run. Make a habit of using this tool and aim to develop 1–2 new cases each week
