@@ -1,63 +1,87 @@
-# 练习任务：完成 3 个 Leadership Principles Case
+# Exercise: Complete 3 Leadership Principles Cases
 
-## Objective（目标）
+## Objective
 
-使用你之前使用过的 "LP Case 挖掘教练 AI"，独立完成至少 3 个不同 Leadership Principle 的 STAR Case，并将它们保存到 GitHub 作为你的面试素材库。
+Build your own AI Case Mining Coach, then use it to complete at least 3 STAR-format cases for different Leadership Principles. Save them to GitHub as part of your job search materials library.
+
+Read the tutorial: [Interview Yourself with AI: Mining Your Cases](https://github.com/easyscale-academy/learn_behavior_interview-project/tree/03-Write-Three-Cases/)
 
 ---
 
-## How-to Guide（操作指引）
+## How-to Guide
 
-### Step 1：规划你的 3 个 Case
+### Step 1: Build Your AI Case Mining Tool
 
-从以下 10 条 LP 中选择 **至少 3 条不同的原则**：
+1. Choose a platform: Claude Projects, ChatGPT Projects, or Gemini Gems
+2. Create a new project
+3. Copy the system prompt from the tutorial into the Instructions field
+4. Test it by typing `Start`
 
-**第一梯队（建议优先）：**
+### Step 2: Plan Your 3 Cases
+
+Pick **at least 3 different LPs** from the following:
+
+**Tier 1 (Recommended):**
 - Learn and Be Curious
 - Deliver Results
 - Ownership
 - Bias for Action
 
-**第二梯队：**
+**Tier 2:**
 - Customer Obsession
 - Dive Deep
 - Insist on the Highest Standards
 - Invent and Simplify
 
-**第三梯队：**
+**Tier 3:**
 - Earn Trust
 - Have Backbone; Disagree and Commit
 
-### Step 2：使用 AI 工具挖掘 Case
+### Step 3: Mine Each Case with AI
 
-对于每一条 LP：
-1. 输入 `Start` 启动 LP Case 挖掘教练
-2. 选择你要写的 LP
-3. 跟着教练完成挖掘，输出 STAR 格式 Case
-4. 检查内容，确保准确且是你能讲出来的版本
-5. 将 Case 保存为 Markdown 文件
+For each LP:
+1. Type `Start` to begin
+2. Select the LP you want to work on
+3. Follow the AI's questions to dig into your experience
+4. Choose a time duration (2 min / 5 min / 10 min)
+5. Review and refine the output
+6. Save as a Markdown file
 
-### Step 3：上传到 GitHub
+### Step 4: Upload to GitHub
 
-1. 在你的 GitHub 仓库中创建一个文件夹（如 `interview-cases/`）
-2. 将 3 个 Case 文件上传到该文件夹
-3. 复制仓库链接，发送给导师
+1. Create a folder in your GitHub repo (e.g., `interview-cases/`)
+2. Upload your 3 case Markdown files
+3. Get the link for each case file
 
-**预计时间：1.5 - 2 小时（每个 Case 约 30 分钟）**
-
----
-
-## Checklist（检查清单）
-
-- [ ] **完成至少 3 个 Case** — 每个 Case 对应不同的 Leadership Principle
-- [ ] **Case 格式正确** — 每个 Case 都是完整的 STAR 格式（Situation-Task-Action-Result）
-- [ ] **上传到 GitHub** — 3 个 Markdown 文件已保存在 GitHub 仓库中
-- [ ] **发送链接给导师** — 将 GitHub 仓库链接提交给导师确认
+**Estimated time:** 1.5 - 2 hours (about 30 minutes per case)
 
 ---
 
-## 💡 小提示
+## Checklist
 
-- 不用一次性做完 3 个，可以分几天完成，每天挖掘 1 个
-- 如果某条 LP 实在没有经历，可以用思想实验的方式完成
-- 这 3 个 Case 只是起步，建议后续继续积累，目标是覆盖所有 10 条核心 LP
+- [ ] **AI tool is set up** — Created a project with the system prompt, tested with `Start`
+- [ ] **Completed at least 3 cases** — Each case covers a different Leadership Principle
+- [ ] **Cases are in STAR format** — Each case has Situation, Task, Action, Result sections
+- [ ] **Uploaded to GitHub** — 3 Markdown files saved in your GitHub repository
+- [ ] **Submitted 3 links to mentor** — One GitHub link per case file
+
+---
+
+## Tips
+
+- You don't have to finish all 3 in one sitting—spread them out over a few days
+- If you can't think of an experience for an LP, try a thought experiment
+- These 3 cases are just the start—aim to eventually cover all 10 core LPs
+- Your cases will evolve—come back and refine them as you practice
+
+## Submission & Verification
+
+When you're done, share your 3 GitHub links with your mentor. Each link should point directly to a case Markdown file.
+
+## Grading Rubric
+
+- **AI tool setup:** Did the student successfully create a project with the system prompt?
+- **Case quantity:** Are there at least 3 cases covering different LPs?
+- **Case quality:** Does each case have specific details (time, place, people, concrete actions)?
+- **STAR format:** Does each case include all four STAR sections?
+- **GitHub submission:** Are all 3 cases saved to GitHub with accessible links?

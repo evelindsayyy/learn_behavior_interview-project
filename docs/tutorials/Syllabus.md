@@ -9,3 +9,7 @@ Understand what behavioral interviews really test before diving into techniques.
 ## 02-Leadership-Principles
 
 Building on the "value" layer from lesson 01, learn why Leadership Principles systematize hundreds of scattered competencies into a manageable framework. Focus on the 4 core principles for new graduates: Learn and Be Curious, Deliver Results, Ownership, and Bias for Action. Discover three methods for developing soft skills: reflecting on experiences, asking experts, and thought experiments.
+
+## 03-AI-Case-Mining
+
+Hands-on practice: build your own AI Case Mining Coach using Claude Projects, ChatGPT Projects, or Gemini Gems. Learn why interviewing yourself is the best way to uncover stories when you "have the goods but can't get them out." Complete 3 STAR-format cases and save them to GitHub as part of your job search materials library.
