@@ -1,41 +1,48 @@
 # Leadership Principles：让面试官看到你的软实力
 
-[Extension: com.atlassian.confluence.macro.core/toc]
-
 ## 📋 本节目标
 
 学完这节，你将：
 
-- 理解 Leadership Principles 在面试中的核心作用
+- 理解为什么我们用 Leadership Principles 作为软实力的评估框架
 - 掌握应届生最需要关注的 10 条原则
 - 学会三种提升软实力的实战方法
-- 能够使用 AI 工具挖掘自己的 Case 故事
 
-## 🎯 为什么要学这个？
+---
 
-面试中有一类问题让很多人头疼——**Behavioral Questions**（行为面试问题）。
+## 🎯 为什么要学 Leadership Principles？
 
-比如：
+上一节课我们讲了 Behavioral Interview 考的三个本质：内容、价值、表达。
 
-- "Tell me about a time when you had to learn something new quickly."
-- "Describe a situation where you disagreed with your team."
-- "What's your biggest weakness?"
+今天我们来深入聊聊"价值"这一层。
 
-这些问题没有"标准答案"，面试官真正想看的是：**你是一个什么样的人？你是怎么思考和行动的？**
+面试官问你一个 behavioral question，背后一定有一个他想考察的"价值点"。问题是——这些价值点到底有多少？
 
-这就是 **Leadership Principles（领导力原则）** 的价值所在。它不是什么玄学，而是一套**评估软实力的框架**。Amazon 把它系统化成了 16 条原则，但本质上，所有大公司都在用类似的标准评估候选人。
+答案是：非常多。如果你把各大公司的 behavioral question 背后的考察点都列出来，可能有上百条。什么 conflict resolution、self-awareness、growth mindset、decision-making、risk tolerance……光是看这些词就头大了，更别说一一准备。
 
-学会这套框架，你就能：
+好消息是，你不需要一一准备。
 
-1. 知道面试官到底想听什么
-2. 从自己的经历中挖掘出有说服力的故事
-3. 用结构化的方式展现你的软实力
+Amazon 做了一件很聪明的事：他们把这些零散的价值点系统化成了 16 条 **Leadership Principles（领导力原则）**。这套框架在业内非常有名，不只是 Amazon 在用，几乎所有大公司考察软实力的底层逻辑都差不多。
+
+举个例子。当面试官问你"Tell me about a time when things went wrong"，他想看的是什么？是你能不能承担责任、主动复盘、把问题解决掉——这本质上就是 **Ownership**。当他问"Tell me about a time you had to learn something new quickly"，他想看的是你的学习能力——这本质上就是 **Learn and Be Curious**。
+
+所以，与其去背几百条零散的价值点，不如掌握这套 Leadership Principles。抓住几条核心原则，你就能应对大部分 behavioral questions。
+
+你可能会问：我又不是在面 Amazon，为什么要学他们的东西？
+
+原因很简单：**LP 不是 Amazon 专属的，它是整个行业对"什么是好员工"的共识。** 只是 Amazon 把它写成了明文，其他公司虽然没有明说，但考察的东西是一样的。学会 LP，你面任何公司都用得上。
 
 ---
 
 ## 📖 应届生最相关的 10 条 Leadership Principles
 
-Leadership Principles 有很多条，但对于应届生来说，你最需要关注的是以下 10 条。我把它们分成了三个梯队：
+Leadership Principles 有 16 条，但我们不需要全部掌握。
+
+你的职场资历越深，需要展现的原则就越多。但作为应届生，你只需要先抓住最核心的几条。等你工作几年之后，自然会有更多经历去展现其他原则。
+
+我们先从最重要的开始，后面再慢慢扩展。
+
+下面是应届生最需要关注的 10 条，我把它们分成了三个梯队：
 
 ### 🥇 第一梯队：核心必备（面试必问）
 
@@ -201,23 +208,6 @@ Leadership Principles 有很多条，但对于应届生来说，你最需要关�
 
 ---
 
-### 🤖 配套工具：LP Case 挖掘教练
-
-我们为你准备了一个 AI 小工具—— [**Leadership Principles Case 挖掘教练**](https://claude.ai/project/019bf886-73ac-75d1-ab76-62619ff08a29)。
-
-它可以帮你：
-
-- 一条一条地挖掘你的 Case 故事
-- 引导你用 STAR 框架整理经历
-- 如果你没有相关经历，带你做思想实验
-- 输出完整的、可以用于面试的 Case 文档
-
-**怎么用：** 在对话中输入 `` Start ``，就可以开始挖掘你的第一个 Case。
-
-**建议：** 把这个工具当作日常练习。每周花 30 分钟，挖掘 1-2 个 Case。等到面试的时候，你就不用临时抱佛脚了。
-
----
-
 ## 👨‍🏫 导师寄语：一通百通的面试心法
 
 你可能会想："Behavioral Questions 有几百种，我怎么可能一一准备？"
@@ -255,20 +245,11 @@ Leadership Principles 有很多条，但对于应届生来说，你最需要关�
 
 ---
 
-## ✅ 完成检查清单
-
-- [ ] 我理解了 Leadership Principles 在面试中的作用
-- [ ] 我知道应届生最需要关注的 10 条原则分别是什么
-- [ ] 我理解了"复盘经历"、"问牛人"、"思想实验"三种提升方法
-- [ ] 我知道如何使用 LP Case 挖掘教练工具
-- [ ] 我理解了"一通百通"的面试心法
-
----
-
 ## 💡 关键要点总结
 
-1. **Leadership Principles 是软实力的评估框架**——所有大公司都在用类似标准
-2. **应届生重点关注 4 条核心原则**：Learn and Be Curious、Deliver Results、Ownership、Bias for Action
-3. **三种提升方法**：复盘经历、问牛人、思想实验——这些不是为了面试"编故事"，而是真正提升你的能力
-4. **用 AI 工具辅助练习**——每周挖掘 1-2 个 Case，积少成多
-5. **掌握核心，一通百通**——理解问题本质比背答案更重要
+1. **为什么学 LP？** ——价值点有上百条，但 LP 把它们系统化了。掌握几条核心原则，就能应对大部分问题。LP 不是 Amazon 专属的，而是整个行业的共识。
+2. **应届生先抓核心**——第一梯队的 4 条原则（Learn and Be Curious、Deliver Results、Ownership、Bias for Action）是你最需要展现的。资历越深需要展现的越多，但我们先从最重要的开始。
+3. **三种提升方法**——复盘经历、问牛人、思想实验。这些不是为了面试"编故事"，而是真正提升你的能力。
+4. **掌握核心，一通百通**——理解问题本质比背答案更重要。
+
+下一节课，我们会开始动手练习——用 AI 工具挖掘你自己的 Case 故事。
