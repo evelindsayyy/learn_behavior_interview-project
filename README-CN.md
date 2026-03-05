@@ -1,208 +1,224 @@
-# 六个优秀 STAR 案例研读
+# 用 AI 模拟面试，练到不紧张
 
-> 阅读六个不同维度、不同背景、不同 Leadership Principle 的优秀行为面试案例，理解什么样的故事能打动面试官。
+> 搭建你的 AI 模拟面试官，完成 3 次完整的行为面试练习，拿到诊断报告并分享给导师。
 
 ---
 
 ## Overview
 
-这一课，我们换个节奏——不写、不练、只读。
+你已经写好了 Case，也读过了优秀案例。现在是时候**开口说**了。
 
-你将阅读六篇精心挑选的行为面试案例，它们来自不同行业、不同岗位、不同职业阶段的候选人。有刚毕业的学生，有工作三五年的工程师，有产品经理，有运营协调员。有的故事充满技术细节，有的故事一行代码都没有。
+很多人准备行为面试时，只做"写"的功夫——Case 写得很漂亮，但一到面试就紧张、卡壳、说不出来。这是因为**写和说是两回事**。你需要练习在压力下、被追问时、用嘴巴把故事讲清楚。
 
-这些案例的共同点是：**它们都是好故事**——结构清晰、细节具体、张力十足，而且都有针对 follow-up 问题的准备。
+这节课，你将搭建一个 AI 模拟面试官。它会像真正的 Amazon 面试官一样问你问题、追问细节、不给你鼓励。练完之后，它会生成一份诊断报告，告诉你哪里说得好、哪里需要改进。
 
-读完之后，你会对"什么样的故事算好"有更直观的感受。
+**目标：完成 3 次完整的模拟面试，每次针对不同的 LP。**
 
 ---
 
 ## Learning Objectives
 
-**为什么要读别人的案例？**
+**为什么模拟面试比写 Case 更重要？**
 
-写自己的故事之前，你需要知道「好」长什么样子。光看 STAR 框架的理论说明是不够的——你需要看到活生生的例子：开头怎么设置场景、中间怎么铺陈行动、结尾怎么呈现结果、follow-up 问题怎么应对。
+写 Case 是"整理思路"，模拟面试是"测试输出"。你可能把 Case 写得很好，但面试时：
 
-更重要的是，你会发现：不同背景的人讲故事的方式很不一样。技术岗会用到 SQL、Kafka、circuit breaker 这些词；非技术岗会聚焦在流程改进、跨部门协调、数据驱动决策上。但无论哪种背景，**好故事的内核是一样的**——有真实的张力、有具体的行动、有可衡量的结果。
+- 紧张到忘词
+- 被追问时答不上来
+- 讲着讲着跑题了
+- 时间把控不好，5 分钟的故事讲了 10 分钟
 
-读完这六篇案例，你会：
+这些问题，**只有开口说才会暴露**。而 AI 模拟面试的好处是：
 
-1. 理解六种不同的 Leadership Principle 如何被具体演绎
-2. 看到从「零技术含量」到「高技术含量」的故事如何各有打动人的方式
-3. 学会如何准备 follow-up 问题——这往往是区分「普通」和「优秀」的关键
+- **随时可用**：不用约导师的时间，想练就练
+- **不会尴尬**：说得再烂也没人笑话你
+- **有追问**：真正的面试一定有 follow-up，AI 会帮你练
+- **有诊断报告**：结束后有详细反馈，知道哪里需要改
+
+完成这节课后，你会：
+
+1. 知道自己在"说"的时候有哪些问题
+2. 熟悉被追问的感觉，不再被 follow-up 打个措手不及
+3. 拿到 3 份诊断报告，明确改进方向
 
 ---
 
 ## Prerequisites
 
-- 了解 STAR 框架的基本结构（Situation, Task, Action, Result）
-- 对 Amazon 的 Leadership Principles 有基本认知
-- 能读懂英文技术文档（案例原文为英文）
+- 已完成 03 课：写好了至少 3 个 LP Case
+- 已完成 04 课：读过优秀案例，知道什么是好故事
+- 有 Claude Pro 账号（用于创建 Claude Project）
 
 ---
 
-## What You'll Study
+## What You'll Build
 
-六篇案例，覆盖六个 Leadership Principle，来自六种不同背景：
+一个专属的 **AI 模拟面试官 Project**，你可以反复使用。
 
-**Case 1: Dive Deep**
-- 角色：Data Scientist
-- 行业：E-commerce
-- 核心张力：发现隐藏的数据问题
-- 技术含量：高
-- 文档：[case-01-dive-deep-uncovering-a-hidden-data-leakage.md](docs/examples/case-01-dive-deep-uncovering-a-hidden-data-leakage.md)
-
-**Case 2: Deliver Results**
-- 角色：Backend Engineer
-- 行业：Fintech / Payments
-- 核心张力：极限时间内交付
-- 技术含量：高
-- 文档：[case-02-deliver-results-fixing-a-payment-service-bottleneck.md](docs/examples/case-02-deliver-results-fixing-a-payment-service-bottleneck.md)
-
-**Case 3: Earn Trust**
-- 角色：Product Manager
-- 行业：Healthcare SaaS
-- 核心张力：搞砸了之后重建信任
-- 技术含量：低
-- 文档：[case-03-earn-trust-how-i-over-promised-to-our-biggest-client-damaged-two-relationships.md](docs/examples/case-03-earn-trust-how-i-over-promised-to-our-biggest-client-damaged-two-relationships.md)
-
-**Case 4: Bias for Action**
-- 角色：Student / Events Director
-- 行业：Campus
-- 核心张力：零资源下的危机执行
-- 技术含量：零
-- 文档：[case-04-bias-for-action-the-venue-fell.md](docs/examples/case-04-bias-for-action-the-venue-fell.md)
-
-**Case 5: Insist on Highest Standards**
-- 角色：Tech Lead
-- 行业：HR SaaS
-- 核心张力：技术判断 vs. 业务压力
-- 技术含量：中高
-- 文档：[case-05-insist-on-the-highest-standards-i-delayed-a-launch-to-add-a-fallback.md](docs/examples/case-05-insist-on-the-highest-standards-i-delayed-a-launch-to-add-a-fallback.md)
-
-**Case 6: Ownership**
-- 角色：Operations Coordinator
-- 行业：Outpatient Healthcare
-- 核心张力：没有权力，推动跨部门变革
-- 技术含量：零
-- 文档：[case-06-ownership-no-one-owned-the-no-show-problem.md](docs/examples/case-06-ownership-no-one-owned-the-no-show-problem.md)
+练习流程：
+1. 输入 `start` 启动
+2. 从 10 道题中选一道
+3. 用语音或文字讲完你的故事
+4. AI 会追问 3 个问题
+5. 你有最后一次总结机会
+6. AI 生成诊断报告
 
 ---
 
 ## Key Concepts
 
-### 什么是「好故事」？
+### 面试模式 vs. 复盘模式
 
-读完这六篇案例，你会发现好故事有几个共同特征：
+这个 AI 有两种"人格"：
 
-**1. 具体的数字和细节**
+**面试模式（答题时）**
+- 冷静、专业、不鼓励
+- 追问直击要害，不会说"回答得不错"
+- 模拟真实 Amazon 面试官的风格
 
-不是"我们提升了性能"，而是"P99 latency 从 4,200ms 降到 61ms"。不是"活动很成功"，而是"127 人出席，出席率 91%，历史最高"。
+**复盘模式（报告后）**
+- 友好、鼓励、给建设性意见
+- 帮你分析哪里可以改进
+- 可以继续讨论报告内容
 
-**2. 真实的张力和冲突**
+### 诊断报告包含什么？
 
-每个故事都有一个"不解决就会出大问题"的时刻。数据泄露会影响 1200 万用户、黑色星期五前 72 小时系统撑不住、场地在活动前 15 小时取消、最大客户要流失。
+每次练习结束，AI 会生成一份完整的诊断报告：
 
-**3. 清晰的个人贡献**
+- **STAR 重构**：帮你把故事整理成结构化版本
+- **LP 匹配分析**：你的回答体现了哪些 LP？
+- **逐段点评**：哪里说得好，哪里太虚
+- **追问回答点评**：3 轮 follow-up 答得怎么样
+- **综合评分**：0-5 分，有详细标准
+- **Top 3 改进建议**：最重要的改进方向
 
-不是"团队做了 X"，而是"我做了 X"。Action 部分会详细描述你具体做了什么、怎么做的、为什么这么做。
+### 一个 session 只练一道题
 
-**4. 多层次的结果**
-
-不只有即时结果（修复了 bug、完成了活动），还有长期影响（建立了新的检测机制、改变了团队的标准流程、被其他团队采用）。
-
-### Follow-up 问题为什么重要？
-
-每篇案例的最后都有 4-5 个 follow-up 问题及建议的回答角度。这些问题模拟的是面试官在听完你的故事后可能追问的方向。
-
-面试官问 follow-up 的目的是：
-
-- **验证真实性**：细节对不对得上？是不是真的做过？
-- **测试思考深度**：你当时考虑过其他选项吗？为什么没选？
-- **探索边界情况**：如果情况不一样会怎么办？如果失败了呢？
-- **评估学习能力**：你从这件事中学到了什么？下次会怎么做？
-
-准备 follow-up 比准备主故事更重要——因为主故事你可以背，follow-up 你背不了。
+这很重要。不要贪多，每次对话只回答一道题，这样诊断报告才有聚焦度。想练下一道题？开一个新对话。
 
 ---
 
-## Reading Guide
+## Exercises
 
-**建议的阅读方式：**
+### 练习 1：搭建你的 AI 模拟面试官
 
-1. **通读一遍**：先完整读完一个案例，感受整体节奏
-2. **关注解读**：每个章节后面的「Why this works」解释了为什么这段写得好
-3. **研究 follow-up**：看看面试官可能怎么追问，以及建议的回答角度
-4. **对比不同案例**：技术岗和非技术岗的讲法有什么不同？新手和老手的故事有什么不同？
+**Step 1：创建 Claude Project**
 
-**阅读时思考这些问题：**
+登录 [Claude.ai](https://claude.ai)，点击左侧的"Projects"，创建一个新项目，命名为 `Behavior Interview Simulator`。
 
-- 这个故事的"张力点"在哪里？是什么让它有戏剧性？
-- Action 部分是怎么展示个人贡献的？
-- 结果部分除了即时影响，还有什么长期价值？
-- 如果这是你的故事，follow-up 问题你能回答吗？
+**Step 2：复制系统提示词**
+
+把下面这份提示词复制到项目的"Instructions"中：
+
+👉 [Behavior Interview 模拟 AI - 中文提示词](./docs/projects/mock-interview/00-instruction-CN.md)
+
+**Step 3：测试一下**
+
+在对话框中输入 `start`，看看 AI 是否按预期生成 10 道题目。
+
+**注意**：这个 Project 是你自己的，如果要分享给导师，记得**先 share project，再 share chat**。光分享 chat 链接，导师是看不到的。
 
 ---
 
-## Reflection: What to Notice
+### 练习 2-4：完成 3 次模拟面试
 
-读完六篇案例后，你可能会注意到：
+**每次练习流程：**
 
-**技术含量不决定故事质量**
+1. 开一个新对话（同一个 Project 里）
+2. 输入 `start`
+3. 从 10 道题中选一道（建议选你已经写过 Case 的 LP）
+4. 用语音或文字完整讲述你的故事
+5. 认真回答 AI 的 3 个追问
+6. 利用最后的总结机会补充或澄清
+7. 拿到诊断报告
 
-Case 4（校园活动）和 Case 6（诊所运营）完全没有代码，但故事同样精彩。好故事的核心是问题解决的思维过程，不是技术细节本身。
+**3 次练习建议覆盖不同的 LP**，比如：
+- 第 1 次：Deliver Results
+- 第 2 次：Ownership
+- 第 3 次：Learn and Be Curious
 
-**不同 LP 的故事有不同的"核心张力"**
+**小技巧：**
 
-- Dive Deep 的张力是"发现别人没发现的问题"
-- Deliver Results 的张力是"时间压力下的交付"
-- Earn Trust 的张力是"犯错后的修复"
-- Bias for Action 的张力是"信息不完整时的决策"
-- Insist on Highest Standards 的张力是"质量 vs. 进度的取舍"
-- Ownership 的张力是"没有权力但推动改变"
+- **建议用语音输入**：更接近真实面试的感觉。Claude 支持语音输入（点麦克风图标）
+- **不要看稿子**：尽量凭记忆讲，看看自己能讲到什么程度
+- **追问答不上来也没关系**：这正是练习的价值，暴露问题才能改进
 
-**Follow-up 回答需要诚实而非完美**
+---
 
-注意 Case 3（Earn Trust）的候选人是怎么承认错误的。面试不是要证明你从不犯错，而是要展示你如何处理错误、从错误中学习。
+## 本节作业
+
+完成 **3 次模拟面试**，每次针对不同的 LP，然后分享给导师。
+
+### 具体要求
+
+1. **搭建 Claude Project** — 使用提供的提示词
+2. **完成至少 3 次模拟面试** — 每次选不同的 LP 题目
+3. **分享给导师, 让导师给你针对性点评** — 先 share project，再分享 3 个 chat 链接
+
+### 提交内容
+
+- 1 个 Project 分享链接（让导师能访问你的 Project）
+- 3 个 Chat 链接（每次模拟面试的对话）
+
+### 预计时间
+
+每次模拟面试约 20-30 分钟（包括阅读诊断报告），总共 1-2 小时。
+
+可以分几天完成，每天练 1 次。
 
 ---
 
 ## Mentor's Note
 
-**为什么这节课只读不写：**
+**为什么这节课让你"说"而不是"写"：**
 
-在教写作之前，我想让你先"看见"好的作品长什么样。
+我见过很多学生，Case 写得漂亮，但面试时一塌糊涂。原因很简单：**写和说是两种完全不同的技能**。
 
-太多候选人准备行为面试时，一上来就闷头写自己的故事，写完之后不知道好不好。他们没有参照系——不知道什么水平算"够好"，什么细节该保留，什么地方该展开。
+写的时候，你可以反复修改、斟酌用词、调整结构。说的时候，你只有一次机会，必须在几秒钟内组织语言、控制节奏、应对追问。这种能力，只能靠练。
 
-这六篇案例是我精心挑选的。它们覆盖了你可能遇到的大部分场景：技术岗和非技术岗、新手和资深、成功的故事和"搞砸后修复"的故事。每一篇的解读都在告诉你：这里为什么写得好，面试官在这里会想到什么。
+AI 模拟面试的价值在于**低成本的重复练习**。你不用担心浪费导师时间，不用担心说得太烂丢人，可以一遍又一遍地练，直到脱口而出。
 
-读完之后，当你开始写自己的故事时，你会有一个内心的标尺。你会知道"我的 Action 部分够具体吗？""我的结果有长期影响吗？""我的 follow-up 能撑得住追问吗？"
+另外，诊断报告是很有价值的反馈工具。真实面试结束后，你通常拿不到任何反馈。但在这里，每次练习结束，你都能看到：
 
-这个标尺比任何技巧都重要。
+- 你的故事被理解成了什么样子
+- 你在哪些地方说得太虚
+- 你的 follow-up 回答有什么问题
+- 具体该怎么改进
+
+**这些反馈，是你真正进步的起点。**
 
 **Key insights:**
 
-- 好故事不是天生的，是被设计出来的——但设计的前提是你知道什么叫"好"
-- 面试官听过无数故事，他们能一秒钟分辨出"背出来的"和"真正理解的"
-- Follow-up 问题是真正的考验——你对自己的故事理解有多深，在这里一览无余
+- 写得好不等于说得好——必须开口练
+- 追问是面试的核心——被追问时不慌，才是真正的准备好了
+- 诊断报告比分数更重要——看改进建议，不要只看分数
 
 **Next steps:**
 
-读完这六篇案例后，你可以开始整理自己的故事素材了。下一课我们会讲如何从你的经历中挖掘出值得讲的故事。
+完成 3 次模拟面试后，回顾你的诊断报告，找出共同的问题。常见的问题包括：
+
+- 细节不够（"做了很多工作"这种话要改掉）
+- 结果没有量化（要有数字）
+- follow-up 答不上来（说明对自己的故事理解不够深）
+
+针对这些问题，回去修改你的 Case，然后再练一轮。这个循环是：**写 → 说 → 诊断 → 改 → 再说**。
 
 ---
 
 ## Quick Reference
 
-**案例列表：**
+**系统提示词：**
 
-- [Case 1: Dive Deep](docs/examples/case-01-dive-deep-uncovering-a-hidden-data-leakage.md)
-- [Case 2: Deliver Results](docs/examples/case-02-deliver-results-fixing-a-payment-service-bottleneck.md)
-- [Case 3: Earn Trust](docs/examples/case-03-earn-trust-how-i-over-promised-to-our-biggest-client-damaged-two-relationships.md)
-- [Case 4: Bias for Action](docs/examples/case-04-bias-for-action-the-venue-fell.md)
-- [Case 5: Insist on Highest Standards](docs/examples/case-05-insist-on-the-highest-standards-i-delayed-a-launch-to-add-a-fallback.md)
-- [Case 6: Ownership](docs/examples/case-06-ownership-no-one-owned-the-no-show-problem.md)
+- [中文提示词](./docs/projects/mock-interview/00-instruction-CN.md)
+
+**使用流程：**
+
+1. 输入 `start` 启动
+2. 选题（#1 - #10）
+3. 讲故事
+4. 回答 3 个追问
+5. 总结
+6. 拿诊断报告
 
 **Key files:**
 
-- `docs/examples/` - 所有案例文档所在目录
+- `docs/projects/mock-interview/` — 模拟面试 AI 的提示词
