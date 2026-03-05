@@ -17,3 +17,7 @@ Hands-on practice: build your own AI Case Mining Coach using Claude Projects, Ch
 ## 04-Some-Good-Examples
 
 A reading-only lesson: study six exemplary STAR stories across different roles (Data Scientist, Backend Engineer, PM, Student, Tech Lead, Operations Coordinator) and Leadership Principles. Learn what makes stories compelling—specific details, real tension, clear individual contribution, multi-level results—and how to handle follow-up questions. Build your internal compass before writing your own.
+
+## 05-Mock-Interview
+
+Transition from writing to speaking: build an AI Mock Interviewer using Claude Projects that simulates real Amazon-style behavioral interviews. Complete 3 full mock sessions with hard follow-ups and diagnostic reports. Learn why writing well doesn't mean speaking well, and establish the improvement cycle: Write → Speak → Diagnose → Revise → Speak Again.
