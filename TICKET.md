@@ -35,8 +35,6 @@ This is a reading-only lesson. No formal submission required. When you're ready 
 
 ## Grading Rubric
 
-> **For instructors and /teach-check assistant** — Students may skip this section.
-
 - **Completion:** Has the student read all six case studies?
 - **Pattern recognition:** Can the student articulate the four characteristics of a good story (specific details, real tension, clear individual contribution, multi-level results)?
 - **LP understanding:** Can the student explain the "signature tension" for each Leadership Principle?
