@@ -4,7 +4,7 @@
 
 Learn why Leadership Principles are an effective framework for behavioral interviews, understand the 10 principles most relevant to new graduates, and discover three methods for developing soft skills.
 
-Read the tutorial: [Leadership Principles: Showing Interviewers Your Soft Skills](https://github.com/sanhehu/learn_behavior_interview-project/tree/02-Leadership-Principles)
+Read the tutorial: [Leadership Principles: Showing Interviewers Your Soft Skills](https://github.com/easyscale-academy/learn_behavior_interview-project/tree/02-Leadership-Principles)
 
 ## Actionable Items
 
@@ -25,8 +25,6 @@ Read the tutorial: [Leadership Principles: Showing Interviewers Your Soft Skills
 This is a reading-only lesson. Once you've completed the reading and understand the core concepts, you're ready to move on to the next lesson where we'll practice using AI tools to mine your own case stories.
 
 ## Grading Rubric
-
-> **For instructors and /teach-check assistant** — Students may skip this section.
 
 - **Framework understanding:** Can the learner explain why LP is useful even if they're not interviewing at Amazon?
 - **Priority recognition:** Does the learner understand why new graduates should focus on Tier 1 principles first?
