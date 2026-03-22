@@ -4,7 +4,7 @@
 
 Understand the three fundamentals that behavioral interviews assess: content, value, and delivery. This foundational knowledge will guide all your future preparation.
 
-Read the tutorial: [What Behavioral Interviews Are Really Testing](https://github.com/sanhehu/learn_behavior_interview-project/tree/01-What-is-Behavior-Interview)
+Read the tutorial: [What Behavioral Interviews Are Really Testing](https://github.com/easyscale-academy/learn_behavior_interview-project/tree/01-What-is-Behavior-Interview)
 
 ## Actionable Items
 
@@ -25,8 +25,6 @@ Read the tutorial: [What Behavioral Interviews Are Really Testing](https://githu
 This is a reading-only lesson. Once you've completed the reading and understand the core concepts, you're ready to move on to the next lesson where we'll start the hands-on exercises.
 
 ## Grading Rubric
-
-> **For instructors and /teach-check assistant** — Students may skip this section.
 
 - **Concept understanding:** Can the learner articulate the three fundamentals (content, value, delivery) and explain their relationship?
 - **Priority recognition:** Does the learner understand why content comes before techniques?
